@@ -36,4 +36,13 @@ async def download_music(client, message):
     except Exception as e:
         await m.edit(f"❌ ስህተት: {str(e)}")
 
-app.run()
+
+import asyncio
+
+async def main():
+    async with app:
+        print("ቦቱ ስራ ጀምሯል!")
+        await asyncio.Event().wait()
+
+if __name__ == "__main__":
+    asyncio.run(main())
